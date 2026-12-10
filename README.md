@@ -12,6 +12,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Vani1510/java-dsa-practice/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Vani1510/java-dsa-practice/tree/master/0238-product-of-array-except-self) |
@@ -40,6 +41,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
 | [0133-clone-graph](https://github.com/Vani1510/java-dsa-practice/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/Vani1510/java-dsa-practice/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Vani1510/java-dsa-practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
@@ -58,12 +60,14 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Vani1510/java-dsa-practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -122,6 +126,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 | [2833-furthest-point-from-origin](https://github.com/Vani1510/java-dsa-practice/tree/master/2833-furthest-point-from-origin) |
 ## Database
 |  |
@@ -274,4 +279,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
