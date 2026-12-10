@@ -1,11 +1,15 @@
 class Solution {
     public int missingNumber(int[] nums) {
+        int arr[]=new int[nums.length+1];
         int n=nums.length;
-        int expsum=n*(n+1)/2;
-        int actsum=0;
-        for(int num:nums){
-            actsum+=num;
+        for(int i=0;i<n;i++){
+            arr[nums[i]]=nums[i];
         }
-        return expsum-actsum;
+        for(int i=0;i<=n;i++){
+            if(arr[i]!=i){
+                return i;
+            }
+        }
+        return 0;
     }
 }
