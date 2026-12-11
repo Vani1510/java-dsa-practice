@@ -18,15 +18,16 @@ public class Solution {
             slow=slow.next;
             fast=fast.next.next;
             if(slow==fast){
-                ListNode a=head;
-               while (a != slow) {
-                    a = a.next;
-                    slow = slow.next;
-                }
-                return a;
+               slow=head;
+               while(fast!=slow){
+               slow=slow.next;
+            fast=fast.next;
+               }
+                return slow;
             }
 
         }
-        return null;
-    }
+    
+      return null;
+}
 }
