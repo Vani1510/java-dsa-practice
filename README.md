@@ -36,6 +36,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0202-happy-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0283-move-zeroes) |
+| [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
 |  |
@@ -59,6 +60,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0168-excel-sheet-column-title](https://github.com/Vani1510/java-dsa-practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Vani1510/java-dsa-practice/tree/master/0242-valid-anagram) |
+| [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0796-rotate-string) |
 | [2833-furthest-point-from-origin](https://github.com/Vani1510/java-dsa-practice/tree/master/2833-furthest-point-from-origin) |
 | [3894-traffic-signal-color](https://github.com/Vani1510/java-dsa-practice/tree/master/3894-traffic-signal-color) |
@@ -81,6 +83,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
+| [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
 ## Tree
 |  |
 | ------- |
