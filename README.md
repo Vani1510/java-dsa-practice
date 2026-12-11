@@ -59,6 +59,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0168-excel-sheet-column-title](https://github.com/Vani1510/java-dsa-practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Vani1510/java-dsa-practice/tree/master/0242-valid-anagram) |
+| [0796-rotate-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0796-rotate-string) |
 | [2833-furthest-point-from-origin](https://github.com/Vani1510/java-dsa-practice/tree/master/2833-furthest-point-from-origin) |
 | [3894-traffic-signal-color](https://github.com/Vani1510/java-dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Sorting
@@ -297,4 +298,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
