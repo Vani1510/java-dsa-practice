@@ -4,15 +4,9 @@ class Solution {
             return false;
         }
         int n=s.length();
-        char []ch=s.toCharArray();
-        char []g=goal.toCharArray();
-        for(int shift=0;shift<n;shift++){
-            char top=ch[0];
-            for(int i=1;i<s.length();i++){
-                ch[i-1]=ch[i];
-            }
-            ch[n-1]=top;
-            if(Arrays.equals(ch,g)){
+            for(int i=0;i<n;i++){
+               String rotated=s.substring(i).concat(s.substring(0,i));
+            if(rotated.equals(goal)){
                 return true;
             }
         }
