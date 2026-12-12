@@ -62,6 +62,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Vani1510/java-dsa-practice/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/Vani1510/java-dsa-practice/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/Vani1510/java-dsa-practice/tree/master/0168-excel-sheet-column-title) |
@@ -201,6 +202,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Vani1510/java-dsa-practice/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
@@ -324,4 +326,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0796-rotate-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Vani1510/java-dsa-practice/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
