@@ -158,6 +158,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/Vani1510/java-dsa-practice/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Vani1510/java-dsa-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0142-linked-list-cycle-ii) |
@@ -206,6 +207,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Vani1510/java-dsa-practice/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/Vani1510/java-dsa-practice/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Vani1510/java-dsa-practice/tree/master/0231-power-of-two) |
