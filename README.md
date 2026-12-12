@@ -22,6 +22,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0283-move-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
+| [0735-asteroid-collision](https://github.com/Vani1510/java-dsa-practice/tree/master/0735-asteroid-collision) |
 | [1046-last-stone-weight](https://github.com/Vani1510/java-dsa-practice/tree/master/1046-last-stone-weight) |
 ## Two Pointers
 |  |
@@ -210,6 +211,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0735-asteroid-collision](https://github.com/Vani1510/java-dsa-practice/tree/master/0735-asteroid-collision) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Vani1510/java-dsa-practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Recursion
 |  |
@@ -253,6 +255,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Vani1510/java-dsa-practice/tree/master/0258-add-digits) |
+| [0735-asteroid-collision](https://github.com/Vani1510/java-dsa-practice/tree/master/0735-asteroid-collision) |
 | [3894-traffic-signal-color](https://github.com/Vani1510/java-dsa-practice/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/Vani1510/java-dsa-practice/tree/master/3959-check-good-integer) |
 ## Number Theory
