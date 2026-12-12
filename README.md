@@ -70,6 +70,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0242-valid-anagram](https://github.com/Vani1510/java-dsa-practice/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0796-rotate-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Vani1510/java-dsa-practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2833-furthest-point-from-origin](https://github.com/Vani1510/java-dsa-practice/tree/master/2833-furthest-point-from-origin) |
 | [3894-traffic-signal-color](https://github.com/Vani1510/java-dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Sorting
@@ -209,6 +210,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Vani1510/java-dsa-practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Recursion
 |  |
 | ------- |
