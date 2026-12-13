@@ -79,6 +79,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/Vani1510/java-dsa-practice/tree/master/0424-longest-repeating-character-replacement) |
+| [0451-sort-characters-by-frequency](https://github.com/Vani1510/java-dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Vani1510/java-dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [3945-digit-frequency-score](https://github.com/Vani1510/java-dsa-practice/tree/master/3945-digit-frequency-score) |
@@ -93,6 +94,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0242-valid-anagram](https://github.com/Vani1510/java-dsa-practice/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/Vani1510/java-dsa-practice/tree/master/0424-longest-repeating-character-replacement) |
+| [0451-sort-characters-by-frequency](https://github.com/Vani1510/java-dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Vani1510/java-dsa-practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2833-furthest-point-from-origin](https://github.com/Vani1510/java-dsa-practice/tree/master/2833-furthest-point-from-origin) |
@@ -110,6 +112,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0242-valid-anagram](https://github.com/Vani1510/java-dsa-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Vani1510/java-dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -179,6 +182,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Vani1510/java-dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [2833-furthest-point-from-origin](https://github.com/Vani1510/java-dsa-practice/tree/master/2833-furthest-point-from-origin) |
 ## Database
 |  |
@@ -341,6 +345,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Vani1510/java-dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [1046-last-stone-weight](https://github.com/Vani1510/java-dsa-practice/tree/master/1046-last-stone-weight) |
 ## Topological Sort
 |  |
@@ -388,6 +393,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Vani1510/java-dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 ## Quickselect
 |  |
 | ------- |
