@@ -26,6 +26,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
@@ -67,6 +68,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0217-contains-duplicate](https://github.com/Vani1510/java-dsa-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Vani1510/java-dsa-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [3945-digit-frequency-score](https://github.com/Vani1510/java-dsa-practice/tree/master/3945-digit-frequency-score) |
 ## String
@@ -93,12 +95,14 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0217-contains-duplicate](https://github.com/Vani1510/java-dsa-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Vani1510/java-dsa-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -160,6 +164,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [2833-furthest-point-from-origin](https://github.com/Vani1510/java-dsa-practice/tree/master/2833-furthest-point-from-origin) |
 ## Database
 |  |
@@ -316,6 +321,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [1046-last-stone-weight](https://github.com/Vani1510/java-dsa-practice/tree/master/1046-last-stone-weight) |
 ## Topological Sort
 |  |
@@ -357,4 +363,12 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Vani1510/java-dsa-practice/tree/master/0020-valid-parentheses) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
