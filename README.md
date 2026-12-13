@@ -32,6 +32,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
+| [0724-find-pivot-index](https://github.com/Vani1510/java-dsa-practice/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Vani1510/java-dsa-practice/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/Vani1510/java-dsa-practice/tree/master/0875-koko-eating-bananas) |
 | [1046-last-stone-weight](https://github.com/Vani1510/java-dsa-practice/tree/master/1046-last-stone-weight) |
@@ -348,6 +349,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0209-minimum-size-subarray-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Vani1510/java-dsa-practice/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/Vani1510/java-dsa-practice/tree/master/0724-find-pivot-index) |
 ## Quicksort
 |  |
 | ------- |
