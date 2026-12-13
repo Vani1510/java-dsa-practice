@@ -41,6 +41,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0875-koko-eating-bananas](https://github.com/Vani1510/java-dsa-practice/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Vani1510/java-dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [1046-last-stone-weight](https://github.com/Vani1510/java-dsa-practice/tree/master/1046-last-stone-weight) |
+| [1539-kth-missing-positive-number](https://github.com/Vani1510/java-dsa-practice/tree/master/1539-kth-missing-positive-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -328,6 +329,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Vani1510/java-dsa-practice/tree/master/0367-valid-perfect-square) |
 | [0875-koko-eating-bananas](https://github.com/Vani1510/java-dsa-practice/tree/master/0875-koko-eating-bananas) |
+| [1539-kth-missing-positive-number](https://github.com/Vani1510/java-dsa-practice/tree/master/1539-kth-missing-positive-number) |
 ## Brainteaser
 |  |
 | ------- |
