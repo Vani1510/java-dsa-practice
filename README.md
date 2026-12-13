@@ -35,6 +35,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0724-find-pivot-index](https://github.com/Vani1510/java-dsa-practice/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Vani1510/java-dsa-practice/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/Vani1510/java-dsa-practice/tree/master/0875-koko-eating-bananas) |
+| [0904-fruit-into-baskets](https://github.com/Vani1510/java-dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [1046-last-stone-weight](https://github.com/Vani1510/java-dsa-practice/tree/master/1046-last-stone-weight) |
 ## Two Pointers
 |  |
@@ -75,6 +76,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/Vani1510/java-dsa-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
+| [0904-fruit-into-baskets](https://github.com/Vani1510/java-dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [3945-digit-frequency-score](https://github.com/Vani1510/java-dsa-practice/tree/master/3945-digit-frequency-score) |
 ## String
 |  |
@@ -257,6 +259,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0209-minimum-size-subarray-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Vani1510/java-dsa-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0643-maximum-average-subarray-i) |
+| [0904-fruit-into-baskets](https://github.com/Vani1510/java-dsa-practice/tree/master/0904-fruit-into-baskets) |
 ## Graph Theory
 |  |
 | ------- |
