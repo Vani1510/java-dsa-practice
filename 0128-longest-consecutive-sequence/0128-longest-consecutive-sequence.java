@@ -16,7 +16,12 @@ class Solution {
                while(set.contains(current+1)){
                 current++;
                 length++;
-               }           
+               }
+            
+            
+            
+
+            
             max=Math.max(max,length);
             }}
         return max;
