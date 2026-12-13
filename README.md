@@ -18,6 +18,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0189-rotate-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Vani1510/java-dsa-practice/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Vani1510/java-dsa-practice/tree/master/0238-product-of-array-except-self) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0643-maximum-average-subarray-i) |
@@ -89,6 +90,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -251,6 +253,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Matrix
 |  |
 | ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
 ## Simulation
 |  |
@@ -272,6 +275,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Binary Search
 |  |
 | ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Vani1510/java-dsa-practice/tree/master/0367-valid-perfect-square) |
 | [0875-koko-eating-bananas](https://github.com/Vani1510/java-dsa-practice/tree/master/0875-koko-eating-bananas) |
