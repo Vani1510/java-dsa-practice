@@ -8,6 +8,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0001-two-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
@@ -41,6 +42,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
@@ -96,6 +98,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
