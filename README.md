@@ -35,6 +35,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
+| [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0643-maximum-average-subarray-i) |
@@ -254,6 +255,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0144-binary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
+| [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0735-asteroid-collision](https://github.com/Vani1510/java-dsa-practice/tree/master/0735-asteroid-collision) |
@@ -333,6 +335,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Vani1510/java-dsa-practice/tree/master/0367-valid-perfect-square) |
+| [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/Vani1510/java-dsa-practice/tree/master/0875-koko-eating-bananas) |
 | [1539-kth-missing-positive-number](https://github.com/Vani1510/java-dsa-practice/tree/master/1539-kth-missing-positive-number) |
@@ -396,6 +399,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
+| [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
 ## String Matching
 |  |
 | ------- |
@@ -413,4 +417,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
