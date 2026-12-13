@@ -22,6 +22,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vani1510/java-dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Vani1510/java-dsa-practice/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Vani1510/java-dsa-practice/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
@@ -250,6 +251,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0643-maximum-average-subarray-i) |
 ## Graph Theory
 |  |
@@ -297,6 +299,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0033-search-in-rotated-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vani1510/java-dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Vani1510/java-dsa-practice/tree/master/0367-valid-perfect-square) |
@@ -339,6 +342,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Vani1510/java-dsa-practice/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 ## Quicksort
