@@ -13,6 +13,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Vani1510/java-dsa-practice/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0128-longest-consecutive-sequence) |
@@ -257,11 +258,13 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Vani1510/java-dsa-practice/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Vani1510/java-dsa-practice/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/Vani1510/java-dsa-practice/tree/master/0258-add-digits) |
 | [0735-asteroid-collision](https://github.com/Vani1510/java-dsa-practice/tree/master/0735-asteroid-collision) |
 | [3894-traffic-signal-color](https://github.com/Vani1510/java-dsa-practice/tree/master/3894-traffic-signal-color) |
