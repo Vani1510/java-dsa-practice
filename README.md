@@ -13,6 +13,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0162-find-peak-element) |
@@ -82,6 +83,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Vani1510/java-dsa-practice/tree/master/0217-contains-duplicate) |
@@ -324,6 +326,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
