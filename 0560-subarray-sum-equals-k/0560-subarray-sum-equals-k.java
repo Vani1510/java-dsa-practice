@@ -8,6 +8,7 @@ class Solution {
                 sum += nums[end];
                 if (sum == k) {
                     count++;
+                
                 }
             }
         }
