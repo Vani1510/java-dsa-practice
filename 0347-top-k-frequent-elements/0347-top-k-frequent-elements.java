@@ -6,11 +6,8 @@ class Solution {
         for (int num : nums) {
             freqMap.put(num, freqMap.getOrDefault(num, 0) + 1);
         }
-
         // Min-heap ordered by ascending frequency
-        PriorityQueue<Integer> minHeap = new PriorityQueue<>(
-            (a, b) -> freqMap.get(a) - freqMap.get(b)
-        );
+        PriorityQueue<Integer> minHeap = new PriorityQueue<>( (a, b) -> freqMap.get(a) - freqMap.get(b)  );
 
         for (int num : freqMap.keySet()) {
             minHeap.offer(num);
