@@ -11,6 +11,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/Vani1510/java-dsa-practice/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Vani1510/java-dsa-practice/tree/master/0054-spiral-matrix) |
@@ -190,6 +191,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Vani1510/java-dsa-practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Vani1510/java-dsa-practice/tree/master/0050-powx-n) |
 | [0168-excel-sheet-column-title](https://github.com/Vani1510/java-dsa-practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0171-excel-sheet-column-number) |
@@ -258,6 +260,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Vani1510/java-dsa-practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Vani1510/java-dsa-practice/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
