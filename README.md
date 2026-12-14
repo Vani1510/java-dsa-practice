@@ -23,6 +23,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0128-longest-consecutive-sequence) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Vani1510/java-dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vani1510/java-dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -229,6 +230,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0048-rotate-image](https://github.com/Vani1510/java-dsa-practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Vani1510/java-dsa-practice/tree/master/0050-powx-n) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Vani1510/java-dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/Vani1510/java-dsa-practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0172-factorial-trailing-zeroes) |
@@ -254,6 +256,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Vani1510/java-dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
