@@ -139,6 +139,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0509-fibonacci-number) |
 ## Tree
 |  |
 | ------- |
@@ -245,6 +246,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0326-power-of-three](https://github.com/Vani1510/java-dsa-practice/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Vani1510/java-dsa-practice/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Vani1510/java-dsa-practice/tree/master/0367-valid-perfect-square) |
+| [0509-fibonacci-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0509-fibonacci-number) |
 | [3894-traffic-signal-color](https://github.com/Vani1510/java-dsa-practice/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/Vani1510/java-dsa-practice/tree/master/3908-valid-digit-number) |
 | [3945-digit-frequency-score](https://github.com/Vani1510/java-dsa-practice/tree/master/3945-digit-frequency-score) |
@@ -275,6 +277,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Vani1510/java-dsa-practice/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Vani1510/java-dsa-practice/tree/master/0342-power-of-four) |
+| [0509-fibonacci-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -427,4 +430,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
