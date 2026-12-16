@@ -23,6 +23,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0128-longest-consecutive-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vani1510/java-dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -330,6 +331,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0090-subsets-ii) |
 | [0231-power-of-two](https://github.com/Vani1510/java-dsa-practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Vani1510/java-dsa-practice/tree/master/0342-power-of-four) |
@@ -440,4 +442,5 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
