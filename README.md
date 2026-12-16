@@ -21,6 +21,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0056-merge-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0128-longest-consecutive-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vani1510/java-dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -328,6 +329,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/Vani1510/java-dsa-practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Vani1510/java-dsa-practice/tree/master/0342-power-of-four) |
@@ -434,4 +436,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0509-fibonacci-number) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
