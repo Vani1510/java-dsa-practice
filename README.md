@@ -152,6 +152,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0111-minimum-depth-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0543-diameter-of-binary-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0590-n-ary-tree-postorder-traversal) |
@@ -169,6 +170,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0207-course-schedule](https://github.com/Vani1510/java-dsa-practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/Vani1510/java-dsa-practice/tree/master/0310-minimum-height-trees) |
+| [0543-diameter-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0543-diameter-of-binary-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0590-n-ary-tree-postorder-traversal) |
@@ -196,6 +198,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0111-minimum-depth-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0543-diameter-of-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Vani1510/java-dsa-practice/tree/master/2236-root-equals-sum-of-children) |
 ## Counting
 |  |
@@ -448,4 +451,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0039-combination-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0090-subsets-ii) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
