@@ -29,8 +29,8 @@ class Solution {
             return currentSum == targetSum;
         }
 
-        boolean leftHasSum = traversal(root.left, currentSum, targetSum);
-        boolean rightHasSum = traversal(root.right, currentSum, targetSum);
-        return leftHasSum || rightHasSum;
+        boolean leftSum = traversal(root.left, currentSum, targetSum);
+        boolean rightSum = traversal(root.right, currentSum, targetSum);
+        return leftSum || rightSum;
     }
 }
