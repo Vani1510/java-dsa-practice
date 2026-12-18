@@ -173,6 +173,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0210-course-schedule-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/Vani1510/java-dsa-practice/tree/master/0310-minimum-height-trees) |
 | [0543-diameter-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Vani1510/java-dsa-practice/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0590-n-ary-tree-postorder-traversal) |
@@ -189,6 +190,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0207-course-schedule](https://github.com/Vani1510/java-dsa-practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/Vani1510/java-dsa-practice/tree/master/0310-minimum-height-trees) |
+| [0547-number-of-provinces](https://github.com/Vani1510/java-dsa-practice/tree/master/0547-number-of-provinces) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vani1510/java-dsa-practice/tree/master/1971-find-if-path-exists-in-graph) |
@@ -310,12 +312,14 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0207-course-schedule](https://github.com/Vani1510/java-dsa-practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/Vani1510/java-dsa-practice/tree/master/0310-minimum-height-trees) |
+| [0547-number-of-provinces](https://github.com/Vani1510/java-dsa-practice/tree/master/0547-number-of-provinces) |
 | [1791-find-center-of-star-graph](https://github.com/Vani1510/java-dsa-practice/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vani1510/java-dsa-practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/Vani1510/java-dsa-practice/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vani1510/java-dsa-practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
