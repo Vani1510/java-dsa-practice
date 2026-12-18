@@ -281,6 +281,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0144-binary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vani1510/java-dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/Vani1510/java-dsa-practice/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
@@ -472,4 +473,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0543-diameter-of-binary-tree) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Vani1510/java-dsa-practice/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
