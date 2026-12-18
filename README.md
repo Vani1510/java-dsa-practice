@@ -32,6 +32,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vani1510/java-dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/Vani1510/java-dsa-practice/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Vani1510/java-dsa-practice/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Vani1510/java-dsa-practice/tree/master/0238-product-of-array-except-self) |
@@ -169,6 +170,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0133-clone-graph](https://github.com/Vani1510/java-dsa-practice/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/Vani1510/java-dsa-practice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Vani1510/java-dsa-practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/Vani1510/java-dsa-practice/tree/master/0310-minimum-height-trees) |
@@ -187,6 +189,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0111-minimum-depth-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0112-path-sum) |
 | [0133-clone-graph](https://github.com/Vani1510/java-dsa-practice/tree/master/0133-clone-graph) |
+| [0200-number-of-islands](https://github.com/Vani1510/java-dsa-practice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Vani1510/java-dsa-practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/Vani1510/java-dsa-practice/tree/master/0310-minimum-height-trees) |
@@ -319,6 +322,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/Vani1510/java-dsa-practice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Vani1510/java-dsa-practice/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vani1510/java-dsa-practice/tree/master/1971-find-if-path-exists-in-graph) |
@@ -328,6 +332,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0048-rotate-image](https://github.com/Vani1510/java-dsa-practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Vani1510/java-dsa-practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0073-set-matrix-zeroes) |
+| [0200-number-of-islands](https://github.com/Vani1510/java-dsa-practice/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
 ## Simulation
