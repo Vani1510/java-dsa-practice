@@ -113,6 +113,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0171-excel-sheet-column-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/Vani1510/java-dsa-practice/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Vani1510/java-dsa-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Vani1510/java-dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0796-rotate-string) |
@@ -285,6 +286,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vani1510/java-dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Vani1510/java-dsa-practice/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0394-decode-string) |
 | [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
@@ -302,6 +304,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Vani1510/java-dsa-practice/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Vani1510/java-dsa-practice/tree/master/0342-power-of-four) |
+| [0394-decode-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
