@@ -156,6 +156,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0110-balanced-binary-tree) |
@@ -173,6 +174,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Vani1510/java-dsa-practice/tree/master/0079-word-search) |
+| [0098-validate-binary-search-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0110-balanced-binary-tree) |
@@ -214,6 +216,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0110-balanced-binary-tree) |
@@ -523,4 +526,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
