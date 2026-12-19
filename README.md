@@ -18,6 +18,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0046-permutations](https://github.com/Vani1510/java-dsa-practice/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Vani1510/java-dsa-practice/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/Vani1510/java-dsa-practice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Vani1510/java-dsa-practice/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0056-merge-intervals) |
@@ -483,6 +484,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0039-combination-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Vani1510/java-dsa-practice/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Vani1510/java-dsa-practice/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Vani1510/java-dsa-practice/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0090-subsets-ii) |
@@ -506,4 +508,8 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Vani1510/java-dsa-practice/tree/master/0239-sliding-window-maximum) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Vani1510/java-dsa-practice/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
