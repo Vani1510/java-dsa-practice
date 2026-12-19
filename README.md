@@ -154,6 +154,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Vani1510/java-dsa-practice/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0509-fibonacci-number) |
 ## Tree
@@ -273,6 +274,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0048-rotate-image](https://github.com/Vani1510/java-dsa-practice/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Vani1510/java-dsa-practice/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/Vani1510/java-dsa-practice/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vani1510/java-dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/Vani1510/java-dsa-practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0171-excel-sheet-column-number) |
@@ -491,6 +493,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Vani1510/java-dsa-practice/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
