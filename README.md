@@ -41,6 +41,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0283-move-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
+| [0496-next-greater-element-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0643-maximum-average-subarray-i) |
@@ -97,6 +98,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/Vani1510/java-dsa-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Vani1510/java-dsa-practice/tree/master/0451-sort-characters-by-frequency) |
+| [0496-next-greater-element-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Vani1510/java-dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Vani1510/java-dsa-practice/tree/master/0904-fruit-into-baskets) |
 | [3945-digit-frequency-score](https://github.com/Vani1510/java-dsa-practice/tree/master/3945-digit-frequency-score) |
@@ -284,6 +286,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0155-min-stack](https://github.com/Vani1510/java-dsa-practice/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
+| [0496-next-greater-element-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0735-asteroid-collision](https://github.com/Vani1510/java-dsa-practice/tree/master/0735-asteroid-collision) |
@@ -437,6 +440,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0042-trapping-rain-water) |
 | [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
+| [0496-next-greater-element-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Vani1510/java-dsa-practice/tree/master/0739-daily-temperatures) |
 ## String Matching
 |  |
