@@ -24,6 +24,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0073-set-matrix-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Vani1510/java-dsa-practice/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0128-longest-consecutive-sequence) |
@@ -109,6 +110,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0020-valid-parentheses](https://github.com/Vani1510/java-dsa-practice/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Vani1510/java-dsa-practice/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/Vani1510/java-dsa-practice/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Vani1510/java-dsa-practice/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Vani1510/java-dsa-practice/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/Vani1510/java-dsa-practice/tree/master/0168-excel-sheet-column-title) |
@@ -168,6 +170,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Vani1510/java-dsa-practice/tree/master/0079-word-search) |
 | [0101-symmetric-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0110-balanced-binary-tree) |
@@ -345,6 +348,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0048-rotate-image](https://github.com/Vani1510/java-dsa-practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Vani1510/java-dsa-practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/Vani1510/java-dsa-practice/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Vani1510/java-dsa-practice/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
@@ -480,6 +484,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0039-combination-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Vani1510/java-dsa-practice/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Vani1510/java-dsa-practice/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Vani1510/java-dsa-practice/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0090-subsets-ii) |
 ## DP on Trees
 |  |
