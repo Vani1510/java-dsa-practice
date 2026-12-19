@@ -31,6 +31,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0090-subsets-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0128-longest-consecutive-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vani1510/java-dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vani1510/java-dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -164,6 +165,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Vani1510/java-dsa-practice/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Vani1510/java-dsa-practice/tree/master/0070-climbing-stairs) |
+| [0152-maximum-product-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/Vani1510/java-dsa-practice/tree/master/0174-dungeon-game) |
 | [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0435-non-overlapping-intervals) |
