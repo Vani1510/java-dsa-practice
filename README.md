@@ -163,6 +163,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0112-path-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0543-diameter-of-binary-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0589-n-ary-tree-preorder-traversal) |
@@ -183,6 +184,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0200-number-of-islands](https://github.com/Vani1510/java-dsa-practice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Vani1510/java-dsa-practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0210-course-schedule-ii) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0310-minimum-height-trees](https://github.com/Vani1510/java-dsa-practice/tree/master/0310-minimum-height-trees) |
 | [0543-diameter-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Vani1510/java-dsa-practice/tree/master/0547-number-of-provinces) |
@@ -219,6 +221,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0112-path-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vani1510/java-dsa-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0543-diameter-of-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/Vani1510/java-dsa-practice/tree/master/2236-root-equals-sum-of-children) |
 ## Counting
@@ -512,4 +515,12 @@ Java DSA and LeetCode practice solutions for placement preparation.
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Vani1510/java-dsa-practice/tree/master/0051-n-queens) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Vani1510/java-dsa-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
