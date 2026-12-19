@@ -48,6 +48,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0283-move-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0435-non-overlapping-intervals) |
+| [0455-assign-cookies](https://github.com/Vani1510/java-dsa-practice/tree/master/0455-assign-cookies) |
 | [0456-132-pattern](https://github.com/Vani1510/java-dsa-practice/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Vani1510/java-dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0540-single-element-in-a-sorted-array) |
@@ -84,6 +85,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0234-palindrome-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/Vani1510/java-dsa-practice/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Vani1510/java-dsa-practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Hash Table
@@ -145,6 +147,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0347-top-k-frequent-elements](https://github.com/Vani1510/java-dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/Vani1510/java-dsa-practice/tree/master/0451-sort-characters-by-frequency) |
+| [0455-assign-cookies](https://github.com/Vani1510/java-dsa-practice/tree/master/0455-assign-cookies) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -340,6 +343,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0011-container-with-most-water](https://github.com/Vani1510/java-dsa-practice/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/Vani1510/java-dsa-practice/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0435-non-overlapping-intervals) |
+| [0455-assign-cookies](https://github.com/Vani1510/java-dsa-practice/tree/master/0455-assign-cookies) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Sliding Window
 |  |
@@ -465,6 +469,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | ------- |
 | [0056-merge-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Vani1510/java-dsa-practice/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/Vani1510/java-dsa-practice/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
