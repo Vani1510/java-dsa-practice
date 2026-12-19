@@ -35,6 +35,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0162-find-peak-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vani1510/java-dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Vani1510/java-dsa-practice/tree/master/0169-majority-element) |
+| [0174-dungeon-game](https://github.com/Vani1510/java-dsa-practice/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/Vani1510/java-dsa-practice/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Vani1510/java-dsa-practice/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Vani1510/java-dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
@@ -159,6 +160,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0053-maximum-subarray](https://github.com/Vani1510/java-dsa-practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Vani1510/java-dsa-practice/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Vani1510/java-dsa-practice/tree/master/0070-climbing-stairs) |
+| [0174-dungeon-game](https://github.com/Vani1510/java-dsa-practice/tree/master/0174-dungeon-game) |
 | [0392-is-subsequence](https://github.com/Vani1510/java-dsa-practice/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/Vani1510/java-dsa-practice/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/Vani1510/java-dsa-practice/tree/master/0509-fibonacci-number) |
@@ -372,6 +374,7 @@ Java DSA and LeetCode practice solutions for placement preparation.
 | [0054-spiral-matrix](https://github.com/Vani1510/java-dsa-practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Vani1510/java-dsa-practice/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/Vani1510/java-dsa-practice/tree/master/0079-word-search) |
+| [0174-dungeon-game](https://github.com/Vani1510/java-dsa-practice/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/Vani1510/java-dsa-practice/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vani1510/java-dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/Vani1510/java-dsa-practice/tree/master/0695-max-area-of-island) |
